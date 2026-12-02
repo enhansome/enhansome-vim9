@@ -43,7 +43,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |                                                                                                                                  |                                                                                                |      |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---- |
 | [dfhx5694/akari.vim](https://github.com/dfhx5694/akari.vim) ⭐ 1 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-11-07                        | LLM plugin for Vim9                                                                            | ⭐1   |
-| [DanBradbury/copilot-chat.vim](https://github.com/DanBradbury/copilot-chat.vim) ⭐ 135 \| 🐛 26 \| 🌐 Vim Script \| 📅 2026-01-17 | Copilot Chat for Vim                                                                           | ⭐134 |
+| [DanBradbury/copilot-chat.vim](https://github.com/DanBradbury/copilot-chat.vim) ⭐ 136 \| 🐛 26 \| 🌐 Vim Script \| 📅 2026-01-17 | Copilot Chat for Vim                                                                           | ⭐134 |
 | [ShayHill/vim9-agent-context](https://github.com/ShayHill/vim9-agent-context) ⭐ 0 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-09-19      | Yank e.g., 'path/to/file#L24L66' to the system clipboard.                                      | ⭐0   |
 | [greeschenko/vim9-ollama](https://github.com/greeschenko/vim9-ollama) ⭐ 15 \| 🐛 2 \| 🌐 Vim Script \| 📅 2026-03-14             | Local driven AI assistent plugin written in the cutting-edge Vim9 script and powered by ollama | ⭐15  |
 | [russt/vimgem](https://github.com/russt/vimgem) ⭐ 2 \| 🐛 2 \| 🌐 Vim Script \| 📅 2026-09-17                                    | Explore AI models from your trusty Vim editor.                                                 | ⭐2   |
@@ -93,7 +93,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |                                                                                                                     |                                                       |     |
 | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- | --- |
 | [jarkko/oulu.vim](https://codeberg.org/jarkko/oulu.vim)                                                             | *No description provided.*                            | ⭐2  |
-| [ycm/poplar.vim](https://github.com/ycm/poplar.vim) ⭐ 23 \| 🐛 2 \| 🌐 Vim Script \| 📅 2026-05-09                  | Popup filetree and pinned files for vim9              | ⭐23 |
+| [ycm/poplar.vim](https://github.com/ycm/poplar.vim) ⭐ 24 \| 🐛 2 \| 🌐 Vim Script \| 📅 2026-05-09                  | Popup filetree and pinned files for vim9              | ⭐23 |
 | [nda-cunh/SupraTree](https://github.com/nda-cunh/SupraTree) ⭐ 1 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-10-23           | A tree for vim                                        | ⭐1  |
 | [nda-cunh/SupraWater](https://github.com/nda-cunh/SupraWater) ⭐ 4 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-07-20         | 🌊 Vim9script plugin File-Manager like nvim-oil       | ⭐4  |
 | [habamax/vim-dir](https://github.com/habamax/vim-dir) ⭐ 78 \| 🐛 4 \| 🌐 Vim Script \| 📅 2026-10-02                | Vim file manager                                      | ⭐77 |
@@ -159,7 +159,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |                                                                                                                            |                                                                    |      |
 | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ---- |
 | [DanielViberg/lsp](https://github.com/DanielViberg/lsp) ⭐ 2 \| 🐛 1 \| 🌐 Vim Script \| 📅 2026-11-27                      | A lightweight, pure vim9script lsp client                          | ⭐2   |
-| [yegappan/lsp](https://github.com/yegappan/lsp/tree/main) ⭐ 792 \| 🐛 130 \| 🌐 Vim Script \| 📅 2026-11-13                | Language Server Protocol (LSP) plugin for Vim9                     | ⭐789 |
+| [yegappan/lsp](https://github.com/yegappan/lsp/tree/main) ⭐ 792 \| 🐛 124 \| 🌐 Vim Script \| 📅 2026-12-02                | Language Server Protocol (LSP) plugin for Vim9                     | ⭐789 |
 | [h-east/lsp.vim](https://github.com/h-east/lsp.vim) ⭐ 14 \| 🐛 1 \| 🌐 Vim Script \| 📅 2026-11-30                         | A Language Server Protocol client for Vim, written in Vim9 script. | ⭐10  |
 | [creativenull/vim-lspclient](https://github.com/creativenull/vim-lspclient) ⭐ 18 \| 🐛 0 \| 🌐 Vim Script \| 📅 2022-09-01 | A highly experimental lsp client for vim. Written in vim9script.   | ⭐18  |
 | [saccarosium/yegappan-lsp-settings](https://github.com/saccarosium/yegappan-lsp-settings) ⚠️ Archived                      | Quickstart configs for yeggapan lsp client                         | ⭐4   |
@@ -250,13 +250,13 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
 |                                                                                                                                                               |                       |         |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- | ------- |
-| [vim/.../pack/.../cfilter](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/cfilter) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30       | :h package-cfilter    | **N/A** |
-| [vim/.../pack/.../comment](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/comment/) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30      | :h package-comment    | **N/A** |
-| [vim/.../pack/.../helpcurwin](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/helpcurwin) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30 | :h package-helpcurwin | **N/A** |
-| [vim/.../pack/.../helptoc](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/helptoc) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30       | :h package-helptoc    | **N/A** |
-| [vim/.../pack/.../hlyank](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/hlyank/) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30        | :h package-hlyank     | **N/A** |
-| [vim/.../pack/.../osc52](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/osc52) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30           | :h package-osc52      | **N/A** |
-| [vim/.../pack/.../termdebug](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/termdebug) ⭐ 41,366 \| 🐛 1,789 \| 🌐 Vim Script \| 📅 2026-11-30   | :h package-termdebug  | **N/A** |
+| [vim/.../pack/.../cfilter](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/cfilter) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02       | :h package-cfilter    | **N/A** |
+| [vim/.../pack/.../comment](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/comment/) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02      | :h package-comment    | **N/A** |
+| [vim/.../pack/.../helpcurwin](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/helpcurwin) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02 | :h package-helpcurwin | **N/A** |
+| [vim/.../pack/.../helptoc](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/helptoc) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02       | :h package-helptoc    | **N/A** |
+| [vim/.../pack/.../hlyank](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/hlyank/) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02        | :h package-hlyank     | **N/A** |
+| [vim/.../pack/.../osc52](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/osc52) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02           | :h package-osc52      | **N/A** |
+| [vim/.../pack/.../termdebug](https://github.com/vim/vim/tree/master/runtime/pack/dist/opt/termdebug) ⭐ 41,395 \| 🐛 1,777 \| 🌐 Vim Script \| 📅 2026-12-02   | :h package-termdebug  | **N/A** |
 
 ## Vim9 Script
 
@@ -272,11 +272,11 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |                                                                                                                      |                                                       |     |
 | -------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- | --- |
 | [habamax/.vim](https://github.com/habamax/.vim) ⭐ 85 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-11-30                       | Personal .vim                                         | ⭐85 |
-| [kennypete/.vimrc](https://github.com/kennypete/.vimrc) ⭐ 4 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-07-29                | My .vimrc                                             | ⭐4  |
-| [lacygoill/config](https://github.com/lacygoill/config/tree/main/.vim) ⭐ 0 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-11-29 | *No description provided.*                            | ⭐0  |
+| [kennypete/.vimrc](https://github.com/kennypete/.vimrc) ⭐ 4 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-12-02                | My .vimrc                                             | ⭐4  |
+| [lacygoill/config](https://github.com/lacygoill/config/tree/main/.vim) ⭐ 0 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-12-02 | *No description provided.*                            | ⭐0  |
 | [bennyyip/dot-vim](https://github.com/bennyyip/dot-vim) ⭐ 9 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-11-22                | *No description provided.*                            | ⭐9  |
 | [mao-yining/dotfile\_vim](https://codeberg.org/mao-yining/dotfile_vim)                                               | *No description provided.*                            | ⭐1  |
-| [64-bitman/vim-config](https://github.com/64-bitman/vim-config) ⭐ 2 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-11-30        | *No description provided.*                            | ⭐2  |
+| [64-bitman/vim-config](https://github.com/64-bitman/vim-config) ⭐ 2 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-12-02        | *No description provided.*                            | ⭐2  |
 | [ShayHill/vimfiles](https://github.com/ShayHill/vimfiles) ⭐ 1 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-09-08              | my personal vimfiles for mostly Python dev on Windows | ⭐1  |
 | [beamiter/vimrc](https://github.com/beamiter/vimrc/) ⭐ 4 \| 🐛 0 \| 🌐 Vim Script \| 📅 2026-11-25                   | vimrc                                                 | ⭐4  |
 
@@ -288,4 +288,4 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
